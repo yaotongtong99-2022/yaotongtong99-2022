@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Tongtong Yao 👋
 
-<!--
-**yaotongtong99-2022/yaotongtong99-2022** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Energy & Power Engineering · Oil & Offshore · Welding Inspection**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+🎓 **Major:** Energy and Power Engineering
+
+🌊 **Industry:** Oil & offshore
+
+🔍 **Certification:** CSWIP 3.2 Senior Welding Inspector
+
+🏛️ **Institution:** Ocean University of China
+
+📍 **Location:** Qingdao, China
