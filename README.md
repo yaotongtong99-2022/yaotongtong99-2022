@@ -1,17 +1,15 @@
-# Hi, I'm Tongtong Yao 👋
+# ✨ Welcome ✨
 
-**Energy & Power Engineering · Oil & Offshore · Welding Inspection**
+🌊　·　⚙️　·　🥚
 
 ---
 
-## About me
+## Meet Naidan
 
-🎓 **Major:** Energy and Power Engineering
+<img src="奶蛋-高清透明动态.gif" width="180" alt="Naidan animated preview">
 
-🌊 **Industry:** Oil & offshore
+**Naidan · ChatGPT Pet**
 
-🔍 **Certification:** CSWIP 3.2 Senior Welding Inspector
+Character artwork & animated preview
 
-🏛️ **Institution:** Ocean University of China
-
-📍 **Location:** Qingdao, China
+[Explore Naidan →](https://github.com/yaotongtong99-2022/naidan)
