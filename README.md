@@ -1,4 +1,6 @@
-# ✨ Welcome ✨
+<div align="center">
+  
+  # ✨ Welcome ✨
 
 🌊　·　⚙️　·　🥚
 
@@ -13,3 +15,6 @@
 Character artwork & animated preview
 
 [Explore Naidan →](https://github.com/yaotongtong99-2022/naidan)
+
+
+</div>
